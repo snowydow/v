@@ -99,7 +99,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class Selenium {
 public static void main(String[] args) throws Exception{
-String username="413697647265",password="14042006", expectedTitle="IONERP";
+String username="",password="", expectedTitle="IONERP";
 WebDriver driver=new ChromeDriver();
 try {
 driver.manage().window().maximize();
