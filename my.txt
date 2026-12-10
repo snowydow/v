@@ -73,22 +73,18 @@ pm.test("Status 404", () => pm.response.to.have.status(404));
 
 
 3)Selenium
-package selenium.maven1;
+package Ris.devops;
+
 import java.time.Duration;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.support.ui.ExpectedCondition;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
-public class selenium {
-
-
+public class Selenium {
 public static void main(String[] args) throws Exception{
-String
-username="",password="",
-expectedTitle="lONER";
+String username="413697647265",password="14042006", expectedTitle="IONERP";
 WebDriver driver=new ChromeDriver();
 try {
 driver.manage().window().maximize();
@@ -99,16 +95,15 @@ driver.findElement(By.id("password")).sendKeys(password);
 driver.findElement(By.xpath("//button[@type='submit' and normalize-space()='Sign In']")).click();
 Thread.sleep(3000);
 String actualTitle = driver.getTitle();
-boolean isPass =
-expectedTitle.equals(actualTitle);
+boolean isPass = expectedTitle.equals(actualTitle);
 System.out.println("RESULT:"+ (isPass ? "PASS":"FAIL") + " (Actual Title: " + actualTitle + ")");
 if (!isPass) throw new AssertionError("Expected:" + expectedTitle + ", Actual: " + actualTitle);
 }finally {
 driver.quit();
+}
+}
+}
 
-}
-}
-}
 
 Dependency choose latest one
 
